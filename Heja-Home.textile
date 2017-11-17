@@ -33,5 +33,4 @@ h1. 2. 게임 개요
 * 예측 불가능한 상황을 경호원의 성장과 게이머의 임기응변으로 극복해 나가야 한다.
 
 그림 (경호원 종류, 몬스터 종류)
-!https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP31imEq4EnCHTxgfLzlBIdnbXArFN1wshpoyiX3zp1r49l5Zt!
-!http://d2ujflorbtfzji.cloudfront.net/key-image/6a9eb58e-154c-44f0-8fea-2c626fbe0d6a.jpg!
+!http://d2ujflorbtfzji.cloudfront.net/key-image/6a9eb58e-154c-44f0-8fea-2c626fbe0d6a.jpg!!https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP31imEq4EnCHTxgfLzlBIdnbXArFN1wshpoyiX3zp1r49l5Zt!
