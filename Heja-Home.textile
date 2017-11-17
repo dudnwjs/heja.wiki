@@ -27,9 +27,11 @@ h1. 2. 게임 개요
 그림 (무녀, 6인경호원, 몬스터, 상황판)
 !http://iggrock.ru/wp-content/uploads/2017/05/Screenshot_2017-05-24-06-34-42-620x349.png!
 
+
 * 유져에게는 한정된 경호원(12인)을 제공한다.
 * 맵이 진행될 수록 강화된 몬스터가 출연한다.
 * 예측 불가능한 상황을 경호원의 성장과 게이머의 임기응변으로 극복해 나가야 한다.
 
 그림 (경호원 종류, 몬스터 종류)
 !https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP31imEq4EnCHTxgfLzlBIdnbXArFN1wshpoyiX3zp1r49l5Zt!
+!http://d2ujflorbtfzji.cloudfront.net/key-image/6a9eb58e-154c-44f0-8fea-2c626fbe0d6a.jpg!
