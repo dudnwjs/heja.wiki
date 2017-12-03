@@ -62,8 +62,11 @@ h2. 3.1. 공지 화면
 
 공지화면에서는 최근 패치내용에 대한 글을 보여준다.
 확인을 클릭이 공지가 사라지고, 게임 선택 또는 게임 시작 버튼이 나타난다.
-!https://github.com/dudnwjs/heja/blob/master/images/hj%EB%A1%9C%EA%B7%B8.png(로그화면)!
-!https://github.com/dudnwjs/heja/blob/master/images/hj%EA%B3%B5%EC%A7%80.png(공지사항)!
+
+|!https://github.com/dudnwjs/heja/blob/master/images/hj%EB%A1%9C%EA%B7%B8.png(로그화면)!|
+|_.<로그화면>|
+|!https://github.com/dudnwjs/heja/blob/master/images/hj%EA%B3%B5%EC%A7%80.png(공지사항)!|
+|_.<공지사항 화면>|
 
 h2. 3.2. 서버 선택
 
@@ -71,8 +74,11 @@ h2. 3.2. 서버 선택
 왼쪽에는 1~10서버 11~20서버와 같이 서버 묶음을 선택하는 리스트 UI가 나타난다.
 오른쪽에는 서버 묶음을 선택했을 경우 1서버 2서버 개별 선택이 가능하도록 출력된다.
 이때 서버의 유져 레벨이 표시된다.
-!https://github.com/dudnwjs/heja/blob/master/images/hj%EA%B2%8C%EC%9E%84%EC%8B%9C%EC%9E%91.png(게임시작)!
-!https://github.com/dudnwjs/heja/blob/master/images/hj%EC%84%9C%EB%B2%84%EC%84%A0%ED%83%9D.png(서버선택)!
+
+|!https://github.com/dudnwjs/heja/blob/master/images/hj%EA%B2%8C%EC%9E%84%EC%8B%9C%EC%9E%91.png(게임시작)!|
+|_.<게임시작 화면>|
+|!https://github.com/dudnwjs/heja/blob/master/images/hj%EC%84%9C%EB%B2%84%EC%84%A0%ED%83%9D.png(서버선택)!|
+|_.<서버선택 화면>|
 
 h2. 3.3. 게임 시작
 
