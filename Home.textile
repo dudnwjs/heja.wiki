@@ -186,10 +186,10 @@ h1. 5. 전투 방법
 이 소요시간이 다른 유져 간 경쟁기준이 된다.
 
 |!https://github.com/dudnwjs/heja/blob/master/images/fight_screen_01.png(전투설명1)!|
-|_.<유져 인터페이스 설명>|
+|_.<유져 인터페이스>|
 |!https://github.com/dudnwjs/heja/blob/master/images/fight_screen_02.png(전투설명2)!|
-|_.<캐릭터 구성 설명>|
+|_.<캐릭터 구성>|
 |!https://github.com/dudnwjs/heja/blob/master/images/fight_screen_03.png(전투설명3)!|
-|_.<일반 몬스터 등장>|
+|_.<일반 몬스터>|
 |!https://github.com/dudnwjs/heja/blob/master/images/fight_screen_04.png(전투설명4)!|
-|_.<보스 몬스터 설명>|
+|_.<보스 몬스터>|
