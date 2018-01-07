@@ -189,9 +189,9 @@ h1. 5. 전투 방법
 |_.<유져 인터페이스>|
 |!https://github.com/dudnwjs/heja/blob/master/images/fight_screen_02.png(전투설명2)!|
 |_.<캐릭터 구성>|
-|!https://github.com/dudnwjs/heja/blob/master/images/fight_screen_03.png(전투설명3)!|
+|!https://github.com/dudnwjs/heja/blob/master/images/battle_basic_normal.png(전투설명3)!|
 |_.<일반 몬스터>|
-|!https://github.com/dudnwjs/heja/blob/master/images/fight_screen_04.png(전투설명4)!|
+|!https://github.com/dudnwjs/heja/blob/master/images/battle_basic_boss_ulti_1.png(전투설명4)!|
 |_.<보스 몬스터>|
 
 h3. 전투 기본 진행 규칙
@@ -228,8 +228,13 @@ h3. 전투 중 강화 시스템
 | 3단계 | 패시브가 활성화 된다. (버프 혹은 디버프) |
 | 4단계 | 기본기가 스킬로 바뀐다. 패시브 및 궁극기가 강화된다.|
 
+|!https://github.com/dudnwjs/heja/blob/master/images/ulti_enabled_1.png(궁극기 활성)!|
 |궁극기 활성 표시|
+|!https://github.com/dudnwjs/heja/blob/master/images/battle_basic_normal_ulti_1.png(전투 궁극기 활성)!|
 |인게임 궁극기 활성 표시|
+|!https://github.com/dudnwjs/heja/blob/master/images/up_enabled_1.png(강화 활성)!|
 |경호원 강화 표시|
+|!https://github.com/dudnwjs/heja/blob/master/images/battle_basic_normal_up_1.png(전투 강화 활성)!|
 |인게임 경호원 강화 표시|
+|!https://github.com/dudnwjs/heja/blob/master/images/battle_interface_1.png(궁극기 및 강화 인터페이스)!|
 |궁극기 및 강화 인터페이스|
