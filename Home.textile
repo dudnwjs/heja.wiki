@@ -195,6 +195,13 @@ h1. 캐릭터 정리
 |6| 적 방어력 저하 | 50% 방어력 저하
                     가드율 저하(?) |
 
+h2. 캐릭터 장비 강화
+
+|!https://github.com/dudnwjs/heja/blob/master/images/upgrade_interface_1.png(캐릭터 강화)!|
+|_.<강화 인터페이스>|
+|!https://github.com/dudnwjs/heja/blob/master/images/upgrade_interface_2.png(캐릭터 강화)!|
+|_.<인게임 강화 인터페이스>|
+
 
 
 
@@ -253,6 +260,15 @@ h1. 전투 중 강화 시스템
 | 3단계 | 패시브가 활성화 된다. (버프 혹은 디버프) |
 | 4단계 | 기본기가 스킬로 바뀐다. 패시브 및 궁극기가 강화된다.|
 
+강화에 필요한 자원 개수는 다음과 같다.
+
+| 단계 | 일반 자원 | 특수 자원 |
+| 1 -> 2 | 5 | 2 |
+| 2 -> 3 | 9 | 3 |
+| 3 -> 4 | 15 | 5 |
+
+궁극기 및 강화 방법에 대한 설계
+
 |!https://github.com/dudnwjs/heja/blob/master/images/ulti_enabled_1.png(궁극기 활성)!|
 |_.궁극기 활성 표시|
 |!https://github.com/dudnwjs/heja/blob/master/images/battle_basic_normal_ulti_1.png(전투 궁극기 활성)!|
@@ -264,9 +280,3 @@ h1. 전투 중 강화 시스템
 |!https://github.com/dudnwjs/heja/blob/master/images/battle_interface_1.png(궁극기 및 강화 인터페이스)!|
 |_.궁극기 및 강화 인터페이스|
 
-* 강화에 필요한 자원 개수
-
-| 단계 | 일반 자원 | 특수 자원 |
-| 1 -> 2 | 5 | 2 |
-| 2 -> 3 | 9 | 3 |
-| 3-> 4 | 15 | 5 |
